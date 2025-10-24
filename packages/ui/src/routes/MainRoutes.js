@@ -22,6 +22,9 @@ const Assistants = Loadable(lazy(() => import('views/assistants')))
 // credentials routing
 const Credentials = Loadable(lazy(() => import('views/credentials')))
 
+// name entry routing
+const NameEntry = Loadable(lazy(() => import('views/nameentry')))
+
 // ==============================|| MAIN ROUTING ||============================== //
 
 const MainRoutes = {
@@ -55,6 +58,10 @@ const MainRoutes = {
         {
             path: '/credentials',
             element: <Credentials />
+        },
+        {
+            path: '/name-entry',
+            element: <NameEntry />
         }
     ]
 }
